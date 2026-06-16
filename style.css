@@ -1,0 +1,116 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background: #f6f2eb;
+  font-family: Inter, sans-serif;
+  overflow-x: hidden;
+}
+
+.hero {
+  position: relative;
+  min-height: 100vh;
+
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+
+  overflow: hidden;
+}
+
+.title {
+  font-size: clamp(4rem, 12vw, 9rem);
+  line-height: 0.9;
+  text-align: center;
+  color: #07071f;
+  font-weight: 800;
+}
+
+.subtitle {
+  margin-top: 30px;
+  font-size: 1.2rem;
+  text-align: center;
+  max-width: 700px;
+  color: #222;
+}
+
+.btn {
+  margin-top: 35px;
+
+  background: #3ed598;
+  border: none;
+
+  padding: 18px 40px;
+  border-radius: 16px;
+
+  font-size: 1.2rem;
+  font-weight: 600;
+
+  cursor: pointer;
+
+  transition: 0.3s;
+}
+
+.btn:hover {
+  transform: translateY(-3px);
+}
+
+.sticker {
+  position: absolute;
+
+  width: 100px;
+  height: 100px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  font-size: 4rem;
+
+  pointer-events: none;
+
+  will-change: transform;
+
+  filter: drop-shadow(6px 8px 0px #221b4d);
+}
+
+/* Initial positions */
+
+.sticker1 {
+  top: 12%;
+  left: 28%;
+}
+
+.sticker2 {
+  top: 30%;
+  left: 55%;
+}
+
+.sticker3 {
+  top: 48%;
+  left: 58%;
+}
+
+.sticker4 {
+  top: 38%;
+  left: 42%;
+}
+
+.sticker5 {
+  top: 30%;
+  left: 65%;
+}
+
+.sticker6 {
+  top: 18%;
+  left: 48%;
+}
+
+.sticker7 {
+  top: 58%;
+  left: 54%;
+}
